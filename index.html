@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akan name generator </title>
+    
+</head class="title" >
+ <h1 class="heading">
+    akan name generator
+ </h1>
+<link rel="stylesheet" href="./styles.css">
+<body>
+    <!--here is the description part of the home page-->
+    <div class="description"></div>
+    <p>this is a website created to assign akan names to children based on the day they were born <br>
+    so as to embrace the ghanian naming culture,<br>
+feel free to try it out and get your Akan name generated😉
+</p>
+    <p>*kindly fill up each section so as to proceed </p>
+    <form action="submit" method="post" class="fillupform">
+        <div class="form-entry">
+            <label for="dob">*Date of Birth</label>
+            <input id="dob" type="date" required>
+        </div>
+
+        <div class="form-entry">
+            <label for="gender">*Gender</label>
+            <select id="gender" required>
+                <option value="">Select gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+        </div>
+    </form>
+    <button type="button" class="buttons"> submit form</button>
+    <button type="button">clear form</button> <br>
+
+    <div id="result" style="margin-top: 20px; font-weight: bold;"></div>
+    <script src="./script.js"></script>
+
+    
+ <p>THANK YOU!!!</p>
+</body>
+
+</html>
